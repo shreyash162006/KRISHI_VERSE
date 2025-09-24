@@ -32,7 +32,7 @@ KRISHI AI Dashboard
 
 - 🌐 **App Link**:   https://krishi-ai-copy-cd0bf75a.base44.app
 - 🎥 **Demo Video**: 
-
+https://drive.google.com/file/d/12_1JJAyirBiPrAXELj2aMJR_8yo75aGi/view?usp=drivesdk
 ---
 
 ## 🧠 Tech Stack
